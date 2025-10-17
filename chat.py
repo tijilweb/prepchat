@@ -7,7 +7,7 @@ from flask_socketio import SocketIO, emit
 import hashlib
 
 app = Flask(__name__)
-app.config['SECRET_KEY'] = 'your_secret_key_here'
+app.config['SECRET_KEY'] = 'prepchat@123'
 socketio = SocketIO(app)
 
 # Initialize SQLite Database
